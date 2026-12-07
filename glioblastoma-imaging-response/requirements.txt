@@ -1,0 +1,18 @@
+# Versions as used on Google Colab (December 2026); newer versions should work.
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+nibabel
+lifelines
+torch
+torchvision
+kagglehub
+imagehash
+Pillow
+monai[nibabel]
+huggingface_hub
+requests
+tabulate
